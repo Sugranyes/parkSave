@@ -8,7 +8,7 @@ L'app detecta quan el Bluetooth del teu vehicle es desconnecta. En aquest instan
 
 ### 🚀 Descarrega l'app
 Pots descarregar l'última versió instal·lable aquí:
-👉 **[Descarregar ParkSave APK](ENLLAÇ_A_LA_TEVA_RELEASE)**
+👉 **[Descarregar ParkSave APK](https://github.com/Sugranyes/parkSave/releases/download/app/app-release.apk)**
 
 ### 🛡️ Privacitat i Filosofia
 - **En català:** Perquè estimem la nostra llengua.
