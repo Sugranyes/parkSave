@@ -17,5 +17,5 @@ Pots descarregar l'última versió instal·lable aquí:
 
 ---
 *Creat amb ❤️ per un desenvolupador independent. Si t'agrada, convida'm a un cafè:*
-[![Buy Me A Coffee]
-<script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="sugrapps" data-color="#f4ef48" data-emoji="🍺"  data-font="Inter" data-text="convida'm a una birra" data-outline-color="#000000" data-font-color="#000000" data-coffee-color="#FFDD00" ></script>
+
+[<a href="https://www.buymeacoffee.com/sugrapps" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>](EL_TEU_ENLLAÇ_DE_BUY_ME_A_COFFEE)
